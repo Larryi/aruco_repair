@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv*/
+/ProPainter/
+/inputs/
+/work/
+/outputs/
+/atlas/
+/models/
+*.mp4
+*.npz
+*.pt
+*.pth

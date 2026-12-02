@@ -1,0 +1,8 @@
+{
+  "ids": [0, 1, 2, 3, 4, 5, 6, 7],
+  "ego_group": "B",
+  "wrist_targets": {
+    "left_wrist": {"id": 2, "material": "clear"},
+    "right_wrist": {"id": 5, "material": "green"}
+  }
+}
